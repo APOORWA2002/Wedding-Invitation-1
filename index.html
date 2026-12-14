@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3e9">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">OUR WEDDING</a>
+    <nav class="desktop-nav">
+      <a href="#home" data-en="Home" data-si="මුල් පිටුව">Home</a>
+      <a href="#events" data-en="Events" data-si="මංගල උත්සවය">Events</a>
+      <a href="#gallery" data-en="Gallery" data-si="ඡායාරූප">Gallery</a>
+      <a href="#location" data-en="Location" data-si="ස්ථානය">Location</a>
+      <a href="#rsvp" data-en="RSVP" data-si="පැමිණීම තහවුරු කරන්න">RSVP</a>
+    </nav>
+    <button class="language-button" id="languageButton" type="button">සිංහල</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="ornament">✧ ❦ ✧</div>
+      <p class="eyebrow" data-en="TOGETHER WITH THEIR FAMILIES" data-si="දෙපාර්ශ්වයේම පවුල්වල ආශිර්වාදය සමඟ">TOGETHER WITH THEIR FAMILIES</p>
+      <p class="intro" data-en="joyfully invite you to celebrate the wedding of" data-si="ඔවුන්ගේ මංගල දිනය සැමරීමට ඔබට ගෞරවයෙන් ආරාධනා කර සිටිමු">joyfully invite you to celebrate the wedding of</p>
+      <h1><span id="brideName">Bride Name</span><small>&</small><span id="groomName">Groom Name</span></h1>
+      <div class="hero-photo-wrap"><img id="heroPhoto" src="assets/couple.jpg" alt="Bride and groom" onerror="this.style.display='none';document.querySelector('.photo-placeholder').style.display='grid'"><div class="photo-placeholder">Add your couple photo<br><small>assets/couple.jpg</small></div></div>
+      <p class="date-line" id="heroDate">Saturday, 20 June 2027</p>
+      <p class="venue-line" id="heroVenue">Wedding Venue · Sri Lanka</p>
+      <a class="gold-button" href="#rsvp" data-en="KINDLY RESPOND" data-si="ඔබගේ පැමිණීම දන්වන්න">KINDLY RESPOND</a>
+      <div class="ornament bottom-ornament">✧ ❦ ✧</div>
+    </section>
+
+    <section class="countdown section">
+      <p class="eyebrow" data-en="COUNTING DOWN TO OUR BIG DAY" data-si="අපගේ විශේෂ දිනයට තවත්">COUNTING DOWN TO OUR BIG DAY</p>
+      <div class="count-grid">
+        <div><strong id="days">00</strong><span data-en="Days" data-si="දින">Days</span></div>
+        <div><strong id="hours">00</strong><span data-en="Hours" data-si="පැය">Hours</span></div>
+        <div><strong id="minutes">00</strong><span data-en="Minutes" data-si="මිනිත්තු">Minutes</span></div>
+        <div><strong id="seconds">00</strong><span data-en="Seconds" data-si="තත්පර">Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <p class="eyebrow">THE CELEBRATION</p>
+      <h2 data-en="Wedding Events" data-si="මංගල උත්සවයේ විස්තර">Wedding Events</h2>
+      <div class="event-card">
+        <div class="event-icon">❦</div><h3 data-en="Wedding Ceremony" data-si="මංගල චාරිත්‍ර">Wedding Ceremony</h3>
+        <p id="eventDate">Saturday, 20 June 2027</p><p id="eventTime">10:00 AM</p><p id="eventVenue">Wedding Venue, Sri Lanka</p>
+      </div>
+      <p class="small-note" data-en="We would be delighted to celebrate this beautiful day with you." data-si="අපගේ සතුටුදායක දිනය ඔබ සමඟ සැමරීමට අපි බලාපොරොත්තු වෙමු.">We would be delighted to celebrate this beautiful day with you.</p>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <p class="eyebrow">OUR MEMORIES</p><h2 data-en="A Little Gallery" data-si="අපගේ මතකයන්">A Little Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/photo1.jpg" alt="Couple photo 1" onerror="this.src='assets/photo-placeholder.svg'">
+        <img src="assets/photo2.jpg" alt="Couple photo 2" onerror="this.src='assets/photo-placeholder.svg'">
+        <img src="assets/photo3.jpg" alt="Couple photo 3" onerror="this.src='assets/photo-placeholder.svg'">
+      </div>
+      <p class="small-note" data-en="More beautiful moments to come..." data-si="තවත් සුන්දර මතකයන් ඉදිරියට...">More beautiful moments to come...</p>
+    </section>
+
+    <section class="section location-section" id="location">
+      <p class="eyebrow">JOIN US</p><h2 data-en="Find the Venue" data-si="උත්සව ස්ථානය">Find the Venue</h2>
+      <p id="locationName">Wedding Venue, Sri Lanka</p>
+      <div class="map-frame"><iframe id="mapFrame" title="Wedding venue map" src="https://www.google.com/maps?q=Sri%20Lanka&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <a class="text-link" id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+    </section>
+
+    <section class="section rsvp-section" id="rsvp">
+      <p class="eyebrow">WE HOPE YOU CAN JOIN US</p><h2 data-en="Kindly Respond" data-si="ඔබගේ පැමිණීම තහවුරු කරන්න">Kindly Respond</h2>
+      <p class="small-note" data-en="Please let us know if you can celebrate with us." data-si="ඔබට අප සමඟ එක්විය හැකිදැයි කරුණාකර දන්වන්න.">Please let us know if you can celebrate with us.</p>
+      <a class="gold-button" id="rsvpLink" href="#" target="_blank" rel="noopener">RSVP HERE</a>
+      <div class="divider-flower">✧</div>
+      <h3 data-en="Send Your Wishes" data-si="ඔබගේ සුබ පැතුම් එවන්න">Send Your Wishes</h3>
+      <a class="outline-button" id="wishesLink" href="#" target="_blank" rel="noopener">SEND WISHES</a>
+      <div class="divider-flower">✧</div>
+      <h3 data-en="Share Your Photos" data-si="ඔබගේ ඡායාරූප බෙදාගන්න">Share Your Photos</h3>
+      <a class="outline-button" id="uploadLink" href="#" target="_blank" rel="noopener">UPLOAD PHOTOS</a>
+    </section>
+
+    <section class="section seating-section" id="seating">
+      <p class="eyebrow">GUEST INFORMATION</p><h2 data-en="Find Your Table" data-si="ඔබගේ මේස අංකය සොයන්න">Find Your Table</h2>
+      <p class="small-note" data-en="Enter your name as given on your invitation." data-si="ඔබගේ ආරාධනා පත්‍රයේ සඳහන් නම ඇතුළත් කරන්න.">Enter your name as given on your invitation.</p>
+      <div class="search-row"><input id="guestSearch" type="text" placeholder="Enter guest name" aria-label="Guest name"><button id="searchButton" class="gold-button" type="button">SEARCH</button></div>
+      <p id="seatResult" class="seat-result" aria-live="polite"></p>
+      <p class="privacy-note">Only add guest details here if you are comfortable making the list public.</p>
+    </section>
+  </main>
+
+  <footer><div class="ornament">✧ ❦ ✧</div><p id="footerNames">Bride Name & Groom Name</p><small>MADE WITH LOVE</small></footer>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
